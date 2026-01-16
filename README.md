@@ -98,4 +98,9 @@ This project aims to optimize the integration of solar energy into the power gri
 - **Shadow Integration**: Improved prediction realism by accounting for partial shading.
 - **Web Platform**: Interactive dashboards for real-time solar and load data visualization.
 
+---
+
+## Credits
+Built by Aniket Kiran Hegde, Aaryan Sanjay Ganvkar, Akshara Bhaskar, and S Riddhi Reddy.
+
 
